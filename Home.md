@@ -14,5 +14,5 @@ Here you will find all the info on how to add content to a project micro website
       * Add video
       * Change tutorials section pictures
 * Change blog pagination and permalinks
-* Write blog posts 
+* Write blog posts _(coming soon)_
 * Disqus
