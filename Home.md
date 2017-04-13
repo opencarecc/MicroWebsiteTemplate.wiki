@@ -15,4 +15,4 @@ Here you will find all the info on how to add content to a project micro website
       * Change tutorials section pictures
 * Change blog pagination and permalinks
 * Write blog posts _(coming soon)_
-* Disqus
+* Disqus _(coming soon)_
