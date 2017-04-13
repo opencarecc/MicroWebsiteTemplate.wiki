@@ -4,7 +4,6 @@ Here you will find all the info on how to add content to a project micro website
 
 * Set up Jekyll on your machine to preview changes before pushing _(coming soon)_
 * Set site name and URL
-* Change blog pagination and permalinks
 * Home page set up
    * Set header background picture
    * Change header copy
@@ -12,5 +11,6 @@ Here you will find all the info on how to add content to a project micro website
       * Change slider pictures
       * Add video
       * Change tutorials section pictures
+* Change blog pagination and permalinks
 * Write blog posts 
 * Disqus
