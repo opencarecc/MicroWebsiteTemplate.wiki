@@ -6,7 +6,7 @@ Here you will find all the info on how to add content to a project micro website
 * Set site name
 * Home page set up
    * Set header background picture
-   * Change header copy
+   * Change header text
    * Arrange grid elements in home page
       * Change slider pictures
       * Add video
