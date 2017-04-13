@@ -3,7 +3,7 @@ Welcome to the wiki of the opencare Micro Website Template!
 Here you will find all the info on how to add content to a project micro website.
 
 * Set up Jekyll on your machine to preview changes before pushing _(coming soon)_
-* Set site name and URL
+* Set site name
 * Home page set up
    * Set header background picture
    * Change header copy
