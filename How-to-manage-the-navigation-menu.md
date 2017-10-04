@@ -4,7 +4,7 @@ The language picker at the right end of the menu will populate itself according 
 
 Each language will have its own menu file, meaning you can translate menu items accordingly!
 
-Menu files are called `navigation.yml` and can be found inside the `_data` folder, and inside the respective language folder, `/en/` `/it/` etc...
+Menu files are called `navigation.yml` and can be found inside the `/_data/` folder, and inside the respective language folder, `/en/` `/it/` etc...
 ```
 MicroWebsiteTemplate
 |
