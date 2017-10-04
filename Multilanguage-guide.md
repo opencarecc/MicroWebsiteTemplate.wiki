@@ -9,3 +9,5 @@ All the examples make references to code that can be found at [https://github.co
 For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteTemplate/](https://opencarecc.github.io/MicroWebsiteTemplate/)
 
 * [How to define languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
+* [https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website](Translate pages)
+* [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages) 
