@@ -32,6 +32,7 @@ permalink: page1/
 ---
 ```
 
+## More details about the frontmatter
 Let's explode the frontmatter for further explanation of its components.
 
 The following strings will determine the content of the highlighted section at the top of the page, in a similar fashion to the header in the homepage of the website
