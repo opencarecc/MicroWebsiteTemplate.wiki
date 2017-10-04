@@ -79,4 +79,4 @@ And of course you can always link to external pages, like in the following block
   url: http://opencare.cc
 ```
 
-Last but not least, when defining the `url:` tags please be sure they are **exactly** the same as the folder name of the page you are linking to (eg. `/about/`), or the `permalink:` tag in the frontmatter of the page!!!
+Last but not least, when defining the `url:` tags please be sure they are **exactly** the same as the folder name of the page you are linking to (eg. the `/about` folder), or the `permalink:` tag in the frontmatter of the page!!!
