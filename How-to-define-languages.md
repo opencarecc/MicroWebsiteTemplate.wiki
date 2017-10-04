@@ -48,7 +48,7 @@ Please pay attention to the `ref:` and `lang:` tags
 * `lang: it` means that this page is in **Italian**
 * `ref: index` means that this page is the translation of whatever other page will be found in the website with the `ref: index` tag _(in our case we have only one other page with that tag, the English one, but we could have multiple)_
 
-The same concept applies to all other pages, see the About page for instance:
+**The same concept applies to all other pages**, see the About page for instance:
 * English About page at /about/index.md
 ```
 ---
