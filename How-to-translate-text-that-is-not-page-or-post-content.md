@@ -49,4 +49,4 @@ license:
                         <br>
                         Hardware - <a href='http://ohwr.org/cernohl' target='_blank'>CERN OHL v.1.2</a>"
 ```
-_Just be sure not to use `'` instead of `"` inside HTML tags (eg `<a href='http://ohwr.org/cernohl'>`), or the site build will break. Also, please keep the dictionary keys clean and do not add too complex HTML!!!_
+_Just be sure to use `'` instead of `"` inside HTML tags (eg `<a href='http://ohwr.org/cernohl'>`), or the site build will break. Also, please keep the dictionary keys clean and do not add too complex HTML!!!_
