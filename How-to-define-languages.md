@@ -1,6 +1,6 @@
 The website languages are defined in the file `_config.yml` in the root folder of the `gh-pages` branch.
 
-### Define the homepage of all languages used in the website
+## Define the homepage of all languages used in the website
 In this snippet of code you can set the path to the **homepage** of all the various languages that you want to translate the website to:
 ```
 # multilingual stuff
@@ -14,14 +14,14 @@ _* Italian will be the second language, and the translated italian homepage `ind
 
 The naming of languages will follow the i18n standard, for a complete of the language abbreviations please refer to this [link](https://www.w3.org/International/O-charset-lang.html)
 
-### Define the default language
+## Define the default language
 You can set the website default language with the following string of code
 ```
 default_lang: "en"
 ```
 _The default language and the language of the `index.html` in the root folder needs to be the same!_
 
-### Translate pages, aka define the language in all the pages of the website
+## Translate pages, aka define the language in all the pages of the website
 It is also needed to define the language in all of the pages of the website that have a translation, the `frontmatter` of the files will come handy to do that.
 
 Take the homepage as an example, the **English** `index.html` in the root directory will show the following frontmatter at the top of the code
@@ -69,7 +69,8 @@ ref: about
 lang: it
 ---
 ```
-### Language folder
+
+## Language folder
 Any of the languages, apart from the default language, need to have a language folder where all the translated pages and posts live.
 
 For instance, the Italian language will have its own `/it/` folder with the following content
