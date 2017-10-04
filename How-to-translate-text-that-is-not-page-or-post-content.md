@@ -3,7 +3,7 @@ There might be content in the website that is not exactly post or page content:
 * read more links
 * footer content
 
-**Please DO NOT hardcode this content in the HTML**, all the content of these layout blocks have been conveniently moved in language files called `lang.yml` that can be found inside the `_data` folder, and inside the respective language folders, `/en/` `/it/` etc...
+**Please DO NOT hardcode this content in the HTML**, all the content of these layout blocks have been conveniently moved in language files called `lang.yml` that can be found inside the `/_data/` folder, and inside the respective language folders, `/en/` `/it/` etc...
 ```
 MicroWebsiteTemplate
 |
