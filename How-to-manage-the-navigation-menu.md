@@ -73,8 +73,10 @@ The following block of code featuring the `sublinks:` tag will instead generate 
       url: /page2
 ```
 
-You can always to external pages, like in the following block of code
+And of course you can always link to external pages, like in the following block of code
 ```
 - title: OPENCARE.CC
   url: http://opencare.cc
 ```
+
+Last but not least, when defining the `url:` tags please be sure they are **exactly** the same as the folder name of the page you are linking to (eg. `/about/`), or the `permalink:` tag in the frontmatter of the page!!!
