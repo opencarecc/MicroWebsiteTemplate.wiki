@@ -21,6 +21,7 @@ The `lang.yml` file is filled with dictionary keys that have been already divide
 * category dictionary keys
 * blog dictionary keys
 
+### Dos and Don'ts
 All the dictionary keys have been conveniently commented, so it should be clear where they pertain to and how to edit them, but a few things need to be taken in account when editing the keys:
 * please always keep the original indentation (breaking the indentation may turn into errors and the incorrect displaying, or not displaying at all, of content)
 * in the case of multiple levels of indentation please be sure to keep the code structure unchanged, since the builder will loop through the list to generate some of the interface elements
