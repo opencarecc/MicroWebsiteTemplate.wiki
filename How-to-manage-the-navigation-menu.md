@@ -54,7 +54,7 @@ While the `navigation.yml` file for the translated menu will look, for instance,
 ```
 _Please note the addition of `/it/` to the paths and the different naming of the menu items_
 
-### How to edit the menu
+## How to edit the menu
 Any of the following blocks of code will generate a menu item with a name and a URL
 ```
 - title: ABOUT
