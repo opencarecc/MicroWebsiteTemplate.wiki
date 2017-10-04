@@ -21,7 +21,7 @@ default_lang: "en"
 ```
 _The default language and the language of the `index.html` in the root folder needs to be the same!_
 
-### Define the language in all the pages of the website
+### Translate pages, aka define the language in all the pages of the website
 It is also needed to define the language in all of the pages of the website that have a translation, the `frontmatter` of the files will come handy to do that.
 
 Take the homepage as an example, the **English** `index.html` in the root directory will show the following frontmatter at the top of the code
