@@ -11,3 +11,4 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
 * [How to define languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
 * [Translate pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages) 
+* [How to manage the navigation menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
