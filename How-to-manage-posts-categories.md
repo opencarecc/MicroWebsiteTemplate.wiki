@@ -33,7 +33,7 @@ where:
 ## Translate a category
 When you have created a category it will be important to create its own translation.
 
-To do that you will create an html file in the `/categories/` folder of the language directory, `/it/` for instance, and name it differently than the default language category, exactly as you had to do with posts:
+To do that you will create an html file in the `/categories/` folder of the language directory, `/it/categories` for instance, and name it differently than the default language category, exactly as you had to do with posts:
 ```
 MicroWebsiteTemplate
 |
