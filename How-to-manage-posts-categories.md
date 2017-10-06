@@ -33,7 +33,7 @@ where:
 ## Translate a category
 When you have created a category it will be important to create its own translation.
 
-To do that you will create an html file in the `/categories/` folder of the language directory, `/it/categories` for instance, and name it differently than the default language category, exactly as you had to do with posts:
+To do that you will create an html file in the `/categories/` folder of the language directory, `/it/categories` for instance, and name it differently than the default language category file, exactly as you had to do with posts:
 ```
 MicroWebsiteTemplate
 |
@@ -55,9 +55,9 @@ ref: category1
 ```
 where:
 * the `title:` tag contains the translation for the page title of the category archive page
-* the `category:` tag contains the translation for category name
+* the `category:` tag contains the translation for the category name
 * the `permalink:` tag contains the path to the file, _**IMPORTANT keep the format `language-folder-here/category/category-name-here`**_
 * the `lang:` and `ref:` tags respectively define the language of the category and the link to the default language category
 
 ## Add your category to the post
-Only at this point it will be possible to add the category to the post's frontmatter
+Only at this point it will be possible to add the category to the post's frontmatter.
