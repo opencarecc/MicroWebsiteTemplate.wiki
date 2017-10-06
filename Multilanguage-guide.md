@@ -14,3 +14,5 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages) 
 * [How to manage the navigation menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 * [How to translate text and visual content that is not page or post content](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-text-that-is-not-page-or-post-content)
+* [How to translate posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts)
+* [How to manage posts categories](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories)
