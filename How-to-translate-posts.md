@@ -19,13 +19,13 @@ categories: ["category1", "category2"]
 ```
 
 Let's have a look at the most important tags in the frontmatter of the post:
-* The tags `lang:` and `ref:` define the language of the post and link to the post's translations, as it happens with pages
-* The `excerpt:` tag contains a brief excerpt of the post, if present it will be displayed in the post lists after the post title, otherwise the system will automagically display the post first paragraph
-* The `image:` tag contains the URL to the image post, this image will be displayed at the top of the post and in the post preview in the post list
-* The `categories:` tag contains a comma separated list of the post categories, _**IMPORTANT: you cannot just enter a category in a post to create the category, please see this page on how to handle categories**_
+* The tags `lang:` and `ref:` respectively define the language of the post and link to the post's translations, as it happens with pages
+* The `excerpt:` tag contains a brief summary of the post, if present it will be displayed in the posts lists after the post title, otherwise the system will automagically display the first paragraph of the post
+* The `image:` tag contains the URL to the post image, this image will be displayed at the top of the post and in the post preview in the posts list
+* The `categories:` tag contains a comma separated list of the post categories, _**IMPORTANT: you cannot just enter a category in a post to create the category, please see this page on how to handle posts categories**_
 
 ## Post naming
-**It's very important NOT to have two posts with the same file name, even if they are translations of the same posts and are located in different directories**
+**It's very important NOT to have two posts with the same file name, even if they are translations of the same post and are located in different directories**
 
 For instance, if we have a post in the default language called
 ```
