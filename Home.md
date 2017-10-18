@@ -1,9 +1,10 @@
 Welcome to the wiki of the opencare Micro Website Template!
 
-Here you will find all the info on how to add content to a project micro website.
+Here you will find all the info on how to add or edit content within a project's micro website.
+All the info are related to files and data in the `gh-pages` branch.
 
 * Set up Jekyll on your machine to preview changes before pushing _(coming soon)_
-* [Set site name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Site-name)
+* [Add or change site name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Site-name)
 * [Change page name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Page-name)
 * Home page set up
    * [Set header background picture](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-background-picture)
