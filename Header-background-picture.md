@@ -1,4 +1,5 @@
 The header background picture will only be displayed on the top section of the Home page.
+
 ![header background](https://raw.githubusercontent.com/opencarecc/MicroWebsiteTemplate/wiki-assets/header-background.png)
 
 To change it please do the following:
