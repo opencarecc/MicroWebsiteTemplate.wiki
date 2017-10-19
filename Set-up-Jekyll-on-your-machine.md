@@ -28,3 +28,11 @@ _From now on whenever you make any changes to the content of your new micro webs
 * Click on `Packages > Jekyll > Toggle Server`
 * Open a browser and paste `http://localhost:3000/` in the address bar
 * Your Jekyll website is served 
+
+_From now on whenever you make any changes to the content of the micro website you can just refresh the page at `http://localhost:3000/` to see the changes in action before committing them to the repository_
+
+## Notes
+We suggest using Atom and the Jekyll package to build the static website, it is handy but of course it is not mandatory.
+
+If you want to use your preferred text editor instead of Atom you can certainly do it, but you have to launch the builder from the command line, please see:
+* [Step 4: Build your local Jekyll site](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/#step-4-build-your-local-jekyll-site)
