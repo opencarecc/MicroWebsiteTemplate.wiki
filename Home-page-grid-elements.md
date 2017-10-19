@@ -43,8 +43,60 @@ For details about how to edit or add the content please refer to the following p
 
 _IMPORTANT: all the content of the blocks can be translated to another language, please don't forget to translate it if you are supporting more laguages_
 
-### Change slider pictures
+### Add/Change slider pictures
 
-### Add video
+![slick slider](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/slick-slider.png?raw=true)
 
-### Change tutorials section pictures and links
+Since the slider pictures will very probably not change depending on the site language, they can't be found in the `lang.yml` file
+
+If you want to add or change the slider pictures please do the following:
+* open the `slick_slider.html` file inside the `/_includes/` folder in the root folder of the website
+* change the image URL inside the image tag `<img src="https://farm5.staticflickr.com/4211/34767438573_c6c73445d7_z_d.jpg">`
+* or duplicate the image tag if you want to add a new one
+
+Notes:
+* add as many pictures as you wish to the slider, just be aware that max 12/13 indicator dots will be shown below the slider
+* it is not mandatory but preferable to always include the image slider in a div with another `include` 
+* you could always link to internal or external images, for instance either of these would work
+```
+    <img src="https://farm5.staticflickr.com/4217/35189199200_654c462308_z_d.jpg">
+    <img src="{{ site.baseurl }}/assets/images/usertest_procedura.jpg">
+    <img src="http://opencarecc.github.io/MicroWebsiteTemplate/assets/images/usertest_procedura.jpg">
+```
+
+### Add/Change video
+A video might be dubbed in different languages so you would be able to change its URL in the `lang.yml` file
+
+To change its URL please to the following:
+* open the `lang.yml` in the language folder of your interest
+* find the `# dictionary keys for video.html include file` string and edit the URL accordingly
+```
+video:
+  title: "video english title"
+  url: "https://www.youtube.com/embed/bARoyq8Tnto"
+```
+_Please note that if you are showing the same video for all languages you need to copy the URL in all of the `lang.yml` files_
+
+### Add/Change tutorials pictures and links
+
+![tutorials](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/tutorials.png?raw=true)
+
+You can edit or add the tutorials pictures and links directly in the `lang.yml` files:
+* please find the `# dictionary keys for tutorials.html include file` string and edit the following to your wishes
+* please keep the indentation structure of the following code snippet intact to support the division in columns, _(where any of the data structures following to a `-` sign represents the content of one column)_
+```
+tutorials:
+  tutorial_column:
+    - title: "Tutorial 1"
+      description: "This is a brief description of Tutorial 1"
+      link: "http://www.google.com"
+      img_url: "https://opencarecc.github.io/MicroWebsiteTemplate/assets/adesivo.jpg"
+    - title: "Tutorial 2"
+      description: "This is a brief description of Tutorial 2"
+      link: "http://www.google.com"
+      img_url: "https://opencarecc.github.io/MicroWebsiteTemplate/assets/adesivo.jpg"
+    - title: "Tutorial 3"
+      description: "This is a brief description of Tutorial 3"
+      link: "http://www.google.com"
+      img_url: "https://opencarecc.github.io/MicroWebsiteTemplate/assets/adesivo.jpg"
+```
