@@ -26,15 +26,15 @@ The rows of the grid are implemented in such a way so that the content will alwa
 </div>
 ```
 
-Available grid blocks are<br>
-`{% include slick_slider.html %}`, an image slider<br>
-`{% include video.html %}`, a video embed<br>
-`{% include release_notes.html %}`, a text block to highlight current project release features<br>
-`{% include tutorials.html %}`, a block of columns with pics and text that link to tutorials<br>
-`{% include news.html %}, a block featuring the pic, title, subtitle and link to the latest three blog posts`<br>
-`{% include contribute.html %}`, a text block with instructions on how to contribute to the project<br>
-`{% include license.html %}`, a text block with info about the open source license<br>
-`{% include credits.html %}`, a text block with info about the maintainers of the project and how to reach them<br>
+**Available grid blocks are**
+* `{% include slick_slider.html %}`, an image slider
+* `{% include video.html %}`, a video embed
+* `{% include release_notes.html %}`, a text block to highlight current project release features
+* `{% include tutorials.html %}`, a block of columns with pics and text that link to tutorials
+* `{% include news.html %}`, a block featuring the pic, title, subtitle and link to the latest three blog posts
+* `{% include contribute.html %}`, a text block with instructions on how to contribute to the project
+* `{% include license.html %}`, a text block with info about the open source license
+* `{% include credits.html %}`, a text block with info about the maintainers of the project and how to reach them
 
 ## Add or edit content of the blocks
 All of the content of the blocks can be found in the `lang.yml` file, inside the `/_data/` folder, inside the respective language folders, `/en/` `/it/` etc...
