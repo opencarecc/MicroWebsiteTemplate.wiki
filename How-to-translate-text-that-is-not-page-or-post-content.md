@@ -1,5 +1,5 @@
 There might be content in the website that is not exactly post or page content:
-* includes content
+* `_includes` content
 * read more links
 * footer content
 
