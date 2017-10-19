@@ -3,7 +3,7 @@ This combination of a publishing system and hosting makes it easy to:
 - keep project's documentation and actual project files in the same place, the repository, _thanks to GitHub Pages_
 - create and publish a variety of content in an easy-to-use language (markdown) and arrange the site layout to match the project's needs, _thanks to Jekyll_
 
-**GitHub Pages will automagically support and build your website through Jekyll, but it will be a good idea to install Jekyll locally on your machine so you can preview your changes and additions immediately instead of having to** `commit > push > wait for the Jekyll build` **all the time**
+**GitHub Pages will automagically support and build your website through Jekyll, but it will be a good idea to install Jekyll locally on your machine so you can preview your changes and additions immediately instead of having to** `commit > push > wait for the Jekyll build` **all the time** ;)
 
 ## Create a new micro website
 * Copy all the content from the `gh-pages` branch of the MicroWebsiteTemplate repository to the `gh-pages` branch of your destination project's repository
