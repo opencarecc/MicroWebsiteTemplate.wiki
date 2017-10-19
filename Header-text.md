@@ -4,7 +4,7 @@ The header text will only be displayed in the header section at the top of the h
 
 To change it please do the following:
 * open the `lang.yml` file, to be found inside the `/_data/` folder, and inside the respective language folders, `/en/` `/it/` etc...
-* please find the `dictionary keys for homeheader.html include file` and edit the text according to your needs
+* find the `dictionary keys for homeheader.html include file` and edit the text according to your needs
 ```
 # dictionary keys for homeheader.html include file
 header:
