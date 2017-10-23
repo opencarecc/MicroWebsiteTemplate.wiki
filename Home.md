@@ -4,7 +4,7 @@ Here you will find all the info on how to add or edit content within a project's
 All the info are related to files and data in the `gh-pages` branch.
 
 * [Set up Jekyll on your machine to preview changes before pushing](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Set-up-Jekyll-on-your-machine)
-* [Define languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
+* [Define website languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
 * [Add or change site name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Site-name)
 * [Change page name and blog name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Page-name-and-blog-name)
 * Home page set up
