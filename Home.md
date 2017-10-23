@@ -14,4 +14,5 @@ All the info are related to files and data in the `gh-pages` branch.
       * [Change slider pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-slider-pictures-and-caption)
       * [Add video](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#add-video)
       * [Change tutorials section pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-tutorials-section-pictures-and-links)
+   * [Page footer](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Footer)
 * [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
