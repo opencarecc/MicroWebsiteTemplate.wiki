@@ -25,7 +25,7 @@ ref: first-post
 ![Post subtitle](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/post-subtitle.png?raw=true)
 * the `date` tag will be used to order posts _(future posts are allowed)_, and it will be displayed right below the post title _**IMPORTANT**_ please always keep the `YEAR-MONTH-DAY` layout
 * the `author` tag will contain information about the author of the post
-* The `excerpt:` tag contains a brief summary of the post, if present it will only be displayed in the posts lists after the post title, otherwise the system will automagically display the first paragraph of the post
+* The `excerpt:` tag contains a brief summary of the post, if present it will only be displayed in the posts lists after the post image (or post title if there is no image), otherwise the system will automagically display the first paragraph of the post
 ![Post excerpt](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/post-excerpt.png?raw=true)
 * The `image:` tag contains the URL to the post image, this image will be displayed at the top of the post, in the post preview in the posts list and in the news widget _**IMPORTANT: see the "Media content tips" section below for info about suggested image size**_
 * The `categories:` tag contains a comma separated list of the post categories, it will be displayed below the post title _**IMPORTANT: you cannot just enter a category in a post to create the category, please see this [page](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories) on how to handle posts categories**_
