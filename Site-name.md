@@ -1,4 +1,4 @@
-The name of the micro website is shown on the top left of the navigation bar.
+The name of the micro website is shown on the top left of the navigation bar, right next to the opencare logo.
 
 ![site name](https://raw.githubusercontent.com/opencarecc/MicroWebsiteTemplate/wiki-assets/sitename.png) 
 
