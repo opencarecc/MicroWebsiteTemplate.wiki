@@ -1,5 +1,7 @@
 Welcome to the wiki of the opencare Micro Website Template!
 
+Here you will find all the info on how to add or edit content within a project's micro website.
+
 All the examples make references to code that can be found at [https://github.com/opencarecc/MicroWebsiteTemplate/tree/gh-pages](https://github.com/opencarecc/MicroWebsiteTemplate/tree/gh-pages)
 
 For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteTemplate/](https://opencarecc.github.io/MicroWebsiteTemplate/)
