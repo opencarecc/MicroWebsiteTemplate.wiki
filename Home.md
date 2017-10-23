@@ -18,3 +18,4 @@ All the info are related to files and data in the `gh-pages` branch.
    * [Comments section](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Disqus)
    * [Page footer](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Footer)
 * [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
+* [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
