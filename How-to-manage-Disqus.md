@@ -7,7 +7,7 @@ The Micro Website Template comes already with a Disqus forum, but any micro webs
 To add a Disqus forum to your website please do the following:
 * create a new Disqus forum on [https://disqus.com/](https://disqus.com/)
 * jump to _Configure Disqus_ and copy the _Website Name_ **(please be sure it's lowercase and with no spaces)**
-* now open the `disqus.html` file inside the `/_includes/` folder
+* now open the `disqus.html` file inside the `/_includes/` folder of the repository
 * find the 
 ```
 var disqus_shortname = 'microwebsitetemplate';
