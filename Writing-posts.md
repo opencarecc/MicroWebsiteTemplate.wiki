@@ -32,7 +32,7 @@ ref: first-post
 ![Post category](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/post-category.png?raw=true)
 
 ## Post naming
-Please refer to this [page](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts/) for details about how to properly name a post file
+Please refer to this [page](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts#post-naming) for details about how to properly name a post file
 
 ## Text content tips
 All the text content of the post can be written in `markdown`, using the `kramdown` library.
