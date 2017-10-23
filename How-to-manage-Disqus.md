@@ -4,7 +4,7 @@ The comments section of the website is based on **Disqus**, _a blog comment host
 
 The Micro Website Template comes already with a Disqus forum, but any micro website needs to have **its own** Disqus forum.
 
-To add a Disqus to your website forum please do the following:
+To add a Disqus forum to your website please do the following:
 * create a new Disqus forum on [https://disqus.com/](https://disqus.com/)
 * jump to _Configure Disqus_ and copy the _Website Name_ **(please be sure it's lowercase and with no spaces)**
 * now open the `disqus.html` file inside the `/_includes/` folder
