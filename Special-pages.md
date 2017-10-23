@@ -45,6 +45,8 @@ buttons:
   - text: Build your own
     link: https://github.com/opencarecc/MicroWebsiteTemplate/wiki
 ``` 
+![Special Page](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/special-page01.png?raw=true)
+
 The following strings will determine the pictures shown in the slider in the second section at the top of the page
 ```
 gallery:
@@ -52,6 +54,8 @@ gallery:
   - "../assets/img02.jpg"
   - "../assets/img03.jpg"
 ```
+![Special page](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/special-page02.png?raw=true)
+
 The following strings will determine the content of the Release section
 ```
 release: Release 1.0 - 2017/08/01
@@ -61,10 +65,14 @@ features:
   - "Feature 3"
 github_release_link: https://github.com/opencarecc/MicroWebsiteTemplate
 ```
+![Special page](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/special-page03.png?raw=true)
+
 The following string will only show posts pertaining to a specific category in the lower section of the page 
 ```
 newsCategory: category1
 ```
+![Special Page](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/special-page04.png?raw=true)
+
 Last but not least, the following strings will take care of identifying the language of the page and link to translations
 ```
 lang: en
