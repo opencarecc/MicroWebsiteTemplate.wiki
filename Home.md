@@ -20,6 +20,6 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
       * [Change tutorials section pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-tutorials-section-pictures-and-links)
    * [Comments section](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Disqus)
    * [Page footer](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Footer)
-* Manage the Navigation Menu
+* [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 * [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
