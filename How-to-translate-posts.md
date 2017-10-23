@@ -1,6 +1,6 @@
 Translating posts is as easy as translating pages.
 
-If default language posts will live inside the `/_posts/` folder, translated posts will live inside the `/it/_posts`, where of course `/it/` is your translation folder and of course can be any language.
+First off, if default language posts will live inside the `/_posts/` folder, translated posts will live inside the `/it/_posts`, where of course `/it/` is your translation folder and of course can be any language.
 
 As per usual all the black magic happens in the frontmatter of the post
 ```
@@ -18,11 +18,11 @@ categories: ["category1", "category2"]
 ---
 ```
 
-Let's have a look at the most important tags in the frontmatter of the post:
+Let's have a look at the most important tags in the frontmatter of the post for translation:
 * The tags `lang:` and `ref:` respectively define the language of the post and link to the post's translations, as it happens with pages
-
-
-
+* The `title`, `subtitle` and `excerpt` tags all can be easily translated
+* The `image` can also be changed in case it contains text in a specific language
+* All `categories` can have translations, just remember to check [How to manage posts categories](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories) and create new ones for the language you want to translate to 
 
 ## Post naming
 **It's very important NOT to have two posts with the same file name, even if they are translations of the same post and are located in different directories**
