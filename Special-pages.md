@@ -80,6 +80,7 @@ ref: page1
 permalink: page1/
 ```
 
+## Translation
 The translated version of the page pagina1.md will live in `/it/pages/` (where `/it/` can be any other languages, as long as the folder really exists...) and will have the following frontmatter
 ```
 ---
