@@ -12,4 +12,7 @@ To add a Disqus forum to your website please do the following:
 ```
 var disqus_shortname = 'microwebsitetemplate';
 ``` 
-* change the `disqus_shortname` variable to your _Website Name_
+* change the `disqus_shortname` variable to your _Website Name_, as in
+```
+var disqus_shortname = 'yourwebsitename';
+```
