@@ -5,7 +5,7 @@ The home page of the micro website has been designed to fit a grid where many co
 ## Grid blocks arrangement
 To change the arrangement of the grid blocks please do the following:
 * open the `index.html` file in the root folder of the micro website
-* if you want to remove a block, delete the `include` tag you want to hide, example: `<!-- {% include news.html %} -->`
+* if you want to remove a block, delete the `include` tag you want to hide, example: `{% include license.html %}`
   * note that if there is only one `include` tag inside a `div` then you should delete the entire `div`, please don't leave divs empty, like for instance
 ```
 <div class="row">
