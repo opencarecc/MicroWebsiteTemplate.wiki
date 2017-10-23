@@ -50,11 +50,10 @@ All the text content of the post can be written in `markdown`, using the `kramdo
   * we suggest to opt for landscape layout images with a resolution of circa 850px Width and 350px Height, so that the image would fit the whole width of the post container and won't steal too much vertical real estate
   * if you want to post a tryptic kind of image layout we suggest to assemble the images in a single image
 ![Post tryptic](https://github.com/opencarecc/MicroWebsiteTemplate/blob/wiki-assets/post-tryptic.png?raw=true)
-* It is also possible to embed and show other kinds of media in post and pages, to do that please paste the following code snippet into your blog post
+* It is also possible to embed and show other kinds of media in post and pages, to do that please paste the following code snippet into your blog post and point the URL to your file
 ```
 <iframe src="https://drive.google.com/file/d/0B2Qw-X5Jj_X_LU44S0hHdDdBSTg/preview" width="640" height="480"></iframe>
 ```
-and point the URL to your file
 
 ## Translation
 All post content can (and should) be translated in all available website languages. For more details on how to translate posts please see [How to translate posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts/)
