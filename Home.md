@@ -18,7 +18,7 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
       * [Change slider pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-slider-pictures-and-caption)
       * [Add video](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#add-video)
       * [Change tutorials section pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-tutorials-section-pictures-and-links)
-   * [Comments section](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Disqus)
+   * [Comments section (Disqus)](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Disqus)
    * [Page footer](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Footer)
 * [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 * [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
