@@ -1,8 +1,27 @@
-# [Multilanguage guide](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Multilanguage-guide)
-* [How to define languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
-* [Translate pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website)
+# [Micro Websites guide](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/)
+### Requirements
+* [Set up Jekyll on your machine](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Set-up-Jekyll-on-your-machine)
+### Getting started
+* [Define website languages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages)
+* [Add or change site name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Site-name)
+* [Change page name (and blog name)](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Page-name-and-blog-name)
+### Home page
+* [Set header background picture](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-background-picture)
+* [Change header text](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-text)
+* [Manage header buttons](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-buttons)
+* [Arrange grid elements in home page](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements)
+  * [Change slider pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-slider-pictures-and-caption)
+  * [Add video](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#add-video)
+  * [Change tutorials section pictures](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Home-page-grid-elements#change-tutorials-section-pictures-and-links)
+* [Comments section (Disqus)](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Disqus)
+* [Page footer](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-Footer)
+### Navigation
+* [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
+### Content generation
+* [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
-* [How to manage the navigation menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
-* [How to translate text and visual content that is not page or post content](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-text-that-is-not-page-or-post-content)
-* [How to translate posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts)
-* [How to manage posts categories](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories)
+### Multilanguage
+* [Translate pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website)
+* [Translate posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts)
+* [Manage posts categories](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories)
+* [Translate text that is not page or post content](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-text-that-is-not-page-or-post-content)
