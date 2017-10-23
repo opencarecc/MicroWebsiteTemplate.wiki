@@ -23,3 +23,8 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
 * [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 * [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
+* Multilanguage
+   * [Translate pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website)
+   * [Translate posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-posts)
+   * [Manage posts categories](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-posts-categories)
+   * [Translate text that is not page or post content](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-translate-text-that-is-not-page-or-post-content)
