@@ -1,7 +1,7 @@
 An homepage, about page and posts might not be enough to describe the complexity of bigger projects.
 For this reason special pages have been created where more detailed content can be shown and highlighted in various forms (see this website as an example: [http://rampette.opencare.cc/](http://rampette.opencare.cc/))
 
-This pages will live in a folder called `/pages/` and will make use of the `projectPage` layout.
+These pages will live in a folder called `/pages/` and will make use of the `projectPage` layout.
 
 The frontmatter of these pages is more complex since they can handle different pieces of information at once.
 Let's take page1.md as an example
