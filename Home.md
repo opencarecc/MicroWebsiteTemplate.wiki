@@ -5,7 +5,7 @@ All the info are related to files and data in the `gh-pages` branch.
 
 * [Set up Jekyll on your machine to preview changes before pushing](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Set-up-Jekyll-on-your-machine)
 * [Add or change site name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Site-name)
-* [Change page name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Page-name)
+* [Change page name and blog name](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Page-name-and-blog-name)
 * Home page set up
    * [Set header background picture](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-background-picture)
    * [Change header text](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Header-text)
