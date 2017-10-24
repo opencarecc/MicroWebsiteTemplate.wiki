@@ -29,7 +29,7 @@ For an interactive demo please check [https://opencarecc.github.io/MicroWebsiteT
 * [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 
 ### Content generation
-* [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
+* [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/writing-posts)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
 
 ### Multilanguage
