@@ -18,7 +18,7 @@
 ### Navigation
 * [Manage the Navigation Menu](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-manage-the-navigation-menu)
 ### Content generation
-* [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/write-posts)
+* [Write blog posts](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/writing-posts)
 * [Special pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/Special-pages)
 ### Multilanguage
 * [Translate pages](https://github.com/opencarecc/MicroWebsiteTemplate/wiki/How-to-define-languages#translate-pages-aka-define-the-language-in-all-the-pages-of-the-website)
